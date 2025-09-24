@@ -1,0 +1,161 @@
+/* Body with background image only */
+/* Body with background image only */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    /* Background image */
+    background: linear-gradient(to bottom, rgba(180, 253, 178, 0.349), rgba(0, 0, 0, 0.466)), url('background.jpg') no-repeat center center;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover; /* fills entire window */
+    background-attachment: fixed; /* stays in place */
+
+    font-family: 'Comic Neue', cursive;
+    color: #3b2e2e;
+}
+.bottom{
+    text-align: center;
+}
+h3{
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.534);
+    margin-top:50px;
+}
+
+/* Game containers */
+.levelShow, .passiveShow, .counter, #potatoImg, .centerbutton {
+    text-align: center;
+    margin: 10px 0;
+    position: relative; /* ensure content is above background */
+    z-index: 1;
+}
+.levelShow, .passiveShow {
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+/* Potato image styling */
+#potatoImg img {
+    width: 250px; /* bigger size */
+    height: auto;
+    border-radius: 0;
+    border: none;
+    box-shadow: none; /* remove shadow */
+    transition: transform 0.4s ease;
+}
+
+#potatoImg img:hover {
+    transform: scale(1.1);
+}
+
+.centerbutton {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/* Container holding upgrade & hire buttons side by side */
+.button-group-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap; /* wrap on small screens */
+}
+/* Each button + label vertically stacked */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.button-label-group {
+    display: flex;
+    flex-direction: row; /* side by side */
+    align-items: center;
+    gap: 8px; /* space between button and label */
+}
+
+/* Buttons styling */
+.buttons {
+    background: #f2d16b;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.buttons:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    background: #91f291;
+}
+
+.buttons:active {
+    transform: scale(0.95);
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+/* Labels styling */
+.labels {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    border: black;
+}
+
+/* Responsive: wrap if screen too small */
+@media (max-width: 500px) {
+    .button-group-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Message styling */
+#message {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #f2d16b; /* soft yellow */
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Small adjustments for smaller screens */
+@media (max-width: 500px) {
+    #potatoImg img {
+        width: 120px;
+    }
+
+
+}
+
+
+/* Game containers */
+.levelShow, .passiveShow, .counter, #potatoImg, .centerbutton {
+    text-align: center;
+    margin: 10px 0;
+    position: relative; /* ensure content is above background */
+    z-index: 1;
+}
+
+/* Potato image styling */
+#potatoImg img {
+    width: 230px;
+    height: auto;
+    border-radius: 12px;
+    
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#potatoImg img:hover {
+    transform: scale(1.1);
+    
+}
+
+
+
+
